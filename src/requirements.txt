@@ -16,3 +16,6 @@ pytest-asyncio                  # Async testing support
 
 # Additional dependencies
 aiohttp                         # Async HTTP client/server framework
+azure-core>=1.38.0 # not directly required, pinned by Snyk to avoid a vulnerability
+urllib3>=2.6.3 # not directly required, pinned by Snyk to avoid a vulnerability
+werkzeug>=3.1.5 # not directly required, pinned by Snyk to avoid a vulnerability
