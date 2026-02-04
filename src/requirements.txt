@@ -16,3 +16,4 @@ pytest-asyncio                  # Async testing support
 
 # Additional dependencies
 aiohttp                         # Async HTTP client/server framework
+zipp>=3.19.1 # not directly required, pinned by Snyk to avoid a vulnerability
